@@ -21,23 +21,23 @@
 
 ## Masternodes
 
-What is involved in running a masternode?
+### What is involved in running a masternode?
 
 The process of setting up, and maintaining a masternode can be quite complicated and involved.  It requires more technical know how than simply running a wallet app and comes with a whole host of security/backup/maintenance considerations that can result in the loss of thousands of dollars if administered incorrectly.
 
 A masternode can be run in a variety of ways:
 * Single node running from your wallet
-** Pros: Relatively cheap and easy to setup
-** Cons: Computer needs to be on 24/7 (if the wallet is closed, you don't get rewards), security concern with insecure Windows installations
+** **Pros:** Relatively cheap and easy to setup
+** **Cons:** Computer needs to be on 24/7 (if the wallet is closed, you don't get rewards), security concern with insecure Windows installations
 * Single masternode running on a VPS/Host, pointing at a (hot or cold) wallet
-** Pros: Secure setup, only the VPS masternode (which doesn't touch any collateral) is 'visible' online
-** Cons: More involved setup, requires monitoring, maintenance
+** **Pros**: Secure setup, only the VPS masternode (which doesn't touch any collateral) is 'visible' online
+** **Cons**: More involved setup, requires monitoring, maintenance
 * Single masternode running via a third party host, pointing at a wallet
-** Pros: Setup of node host is done for you, less need to worry about maintenance
-** Cons: Easier to setup, but you pay a price, expect to lose a large chunk of node income.
+** **Pros**: Setup of node host is done for you, less need to worry about maintenance
+** **Cons**: Easier to setup, but you pay a price, expect to lose a large chunk of node income.
 * Multiple masternodes running on a VPS(s)/Host(s), pointing at a (hot or cold) wallet
-** Pros: Host multiple masternodes at once on the same kit, gain node income without sacrificing on additional hosting costs
-** Cons: Much more involved setup, requires moderate networking/addressing/Linux knowledge, but cheap with maximised gains.
+** **Pros**: Host multiple masternodes at once on the same kit, gain node income without sacrificing on additional hosting costs
+** **Cons**: Much more involved setup, requires moderate networking/addressing/Linux knowledge, but cheap with maximised gains.
 
 ### How to setup a masternode?
 
@@ -56,9 +56,18 @@ As a general rule of thumb, as of January 2018, node income would tend to averag
 
 ### What is staking / PoS?
 
+Proof of Stake is an alternative earning mechanism for cryptocurrencies compared to the more power hungry Proof of Work (PoW).
+Read more at:
+* https://en.wikipedia.org/wiki/Proof-of-stake
+* https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ
+
 ### Can I stake and run masternode at the same time?
 
+Yes, with SYNX, you can stake the amount above any masternode collateral stored in your wallet(s)
+
 ### What is the expected staking income
+
+For 5000 SYNX in staking mode, the staking income was 10-30SYNX a day
 
 ## Gravity (GRAV) Airdrop
 
@@ -69,3 +78,6 @@ The Gravity snapshot took place on November 11th 2017 (##CONFIRM DATES##), with 
 ### When will the Gravity (GRAV) airdrop/claim take place?
 
 The gravity airdrop is announced for mid February 2018 (##CONFIRM DATES##)
+
+## Trouble Shooting
+
