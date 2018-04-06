@@ -1,3 +1,4 @@
+ NORMAL  Syndicate_FAQ.md                                                                                                                                                                                                                                                                                              modula2  utf-8[unix]   17%   15:  1
 # General
 
 ### What is Syndicate (SYNX)?
@@ -67,7 +68,9 @@ Yes, with SYNX, you can stake the amount above any masternode collateral stored 
 
 ### What is the expected staking income
 
-For 5000 SYNX in staking mode, the staking income was 10-30SYNX a day
+As a broad guide:
+* For 1000 SYNX, expect 1-2 5-10SYNX a day
+* For 5000 SYNX, expect 4-7 rewards 20-35SYNX a day
 
 ## Gravity (GRAV) Airdrop
 
@@ -80,4 +83,3 @@ The Gravity snapshot took place on November 11th 2017 (##CONFIRM DATES##), with 
 The gravity airdrop is announced for mid February 2018 (##CONFIRM DATES##)
 
 ## Trouble Shooting
-
